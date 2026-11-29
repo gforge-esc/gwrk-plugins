@@ -1,6 +1,6 @@
 # gwrk-plugins
 
-The companion plugin registry extends gwrk with external agent adapters, polyglot framework enforcement packs and review strategies. It targets published core `1.6.0-beta.2`. Blocked: none.
+The companion plugin registry extends gwrk with external agent adapters, polyglot framework enforcement packs and review strategies. It supports published core `1.6.0-beta.2` or later. Blocked: none.
 
 ## Prominent Links
 
@@ -105,7 +105,7 @@ Core retired the Gemini CLI backend. Antigravity CLI (`agy`) ships bundled with 
 
 ## Core Compatibility
 
-This repository requires published gwrk core `1.6.0-beta.2` or later. The `1.6.0-beta.3` portal navigation repair awaits review and publication.
+Core `1.6.0-beta.3` is published. Follow the [core README](https://github.com/gforge-esc/gwrk#readme) for the current recommended version and install steps.
 
 Published release `1.6.0-beta.1` from November 6 does not include new core contracts. It lacks policy selection and agent registry contracts. It also lacks model discovery.
 
